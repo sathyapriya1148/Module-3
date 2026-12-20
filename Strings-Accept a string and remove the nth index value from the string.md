@@ -15,8 +15,19 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+```
+string=input()
+n=int(input())
+es=''
+for i in range(len(string)):
+    if i!=n:
+        es+=string[i]
+print(es)
+```
 
 ## Output
+<img width="952" height="332" alt="image" src="https://github.com/user-attachments/assets/6c7b3329-78e4-4d2f-bf38-d787204e1fb3" />
 
 ## Result
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
+
